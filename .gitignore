@@ -1,1 +1,3 @@
 ﻿data/INvideos.csv.xlsx
+__pycache__/
+*.pyc
